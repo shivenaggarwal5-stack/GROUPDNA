@@ -1,8 +1,11 @@
 -> GroupDNA – Your WhatsApp Group Chat, Decoded
+
 GroupDNA is a Python-based WhatsApp group chat analyser that studies messaging patterns, activity timings, word frequency and group member personalities.
+
 ==> Project Description
 This project analyses a synthetic WhatsApp chat dataset named `hostel_bois.txt`, containing 3,174 messages from six participants over a period of 60 days.
 The main aim is to understand how people communicate in a group and identify interesting patterns using Python programming.
+
 ==> Features
 1. **Chat Parser:** Reads the WhatsApp chat export and separates normal messages, media messages, deleted messages and system messages.
 2. **Group Overview:** Displays total messages, participants, date range and individual message counts.
@@ -11,12 +14,14 @@ The main aim is to understand how people communicate in a group and identify int
 5. **Response Time Analysis:** Calculates average response times and identifies the longest silent streaks.
 6. **Personality Detection:** Uses scoring methods to identify eight possible group personalities.
 7. **Final Report:** Combines the results into one organised GroupDNA report.
+ 
 ==> Technologies Used
 - Python
 - NumPy
 - Google Colab
 - Dictionaries, lists, loops and string operations
 - Datetime module
+
 ==> Project Constraints
 The project was developed using Python fundamentals and NumPy.
 The following were not used:
@@ -35,6 +40,7 @@ The personality results were:
 - Rahul – The Spammer
 - Vikas – The Ghost
 Vikas had the longest silent streak, while Rahul had the fastest average response time.
+
 ==> Conclusion
 This project demonstrates how basic Python programming concepts can be used to analyse text data and discover communication patterns without relying on large data-analysis libraries.
 
